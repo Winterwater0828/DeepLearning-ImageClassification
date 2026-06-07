@@ -1,4 +1,4 @@
-# 深度学习图像分类姓名学习：MobileNetV2 微调与 LoRA 对比
+# 深度学习图像分类学习：MobileNetV2 微调与 LoRA 对比
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![MindSpore](https://img.shields.io/badge/MindSpore-2.6.0-red.svg)](https://www.mindspore.cn/)
